@@ -1,0 +1,80 @@
+body{
+  font-family:'Segoe UI',sans-serif;
+}
+
+/* HERO */
+.hero{
+  height:50vh;
+  background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+  url("./assert/hero.jpg");
+  background-size:cover;
+  background-position:center;
+  color:#fff;
+}
+
+.zomato-text{
+  font-size:72px;
+  font-weight:700;
+}
+
+/* SEARCH */
+.search-bar{
+  background:#fff;
+  border-radius:10px;
+  padding:10px;
+}
+.search-bar input,.search-bar select{
+  border:none;
+  outline:none;
+}
+
+/* OPTION CARDS */
+.option-card{
+  border-radius:15px;
+  overflow:hidden;
+  transition:.3s;
+  cursor:pointer;
+}
+.option-card:hover{
+  transform:scale(1.05);
+}
+.option-card img{
+  height:200px;
+  object-fit:cover;
+}
+
+/* COLLECTIONS */
+.collection-card{
+  position:relative;
+  border-radius:15px;
+  overflow:hidden;
+}
+.collection-card img{
+  height:300px;
+  width:100%;
+  object-fit:cover;
+}
+.collection-text{
+  position:absolute;
+  bottom:0;
+  width:100%;
+  padding:15px;
+  background:linear-gradient(transparent,rgba(0,0,0,.8));
+  color:#fff;
+}
+
+/* NAVBAR */
+#mainNav{
+  background:#e23744;
+  display:none;
+}
+
+/* DARK MODE */
+.dark{
+  background:#121212;
+  color:#fff;
+}
+.dark .card{
+  background:#1f1f1f;
+  color:#fff;
+}
